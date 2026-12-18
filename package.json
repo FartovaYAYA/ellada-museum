@@ -1,0 +1,16 @@
+{
+  "name": "ancient-greece-museum",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --check src/main.js && node --check src/museum.js && node --check src/textures.js && node --check src/data.js",
+    "build": "node build.mjs",
+    "start": "python3 -m http.server 8080 --bind 0.0.0.0"
+  },
+  "license": "ISC",
+  "description": "Автономний інтерактивний 3D-музей Давньої Греції українською мовою",
+  "devDependencies": {
+    "esbuild": "^0.25.5",
+    "three": "^0.170.0"
+  },
+  "private": true
+}
